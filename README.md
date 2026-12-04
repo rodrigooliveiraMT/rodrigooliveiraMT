@@ -8,7 +8,7 @@ Cuiabá – MT · Disponível para trabalho 100% remoto · oliveirarodrigocr@gma
 
 Analista de Quality Assurance com mais de 4 anos de experiência em testes de software e atuação desde 2020 em análise de requisitos e qualidade de sistemas. Experiência em testes manuais funcionais, exploratórios e de regressão, criação de cenários e casos de teste, registro e acompanhamento de defeitos com evidências e participação em Sprints com Scrum, Ágil e Kanban.
 
-Certificado ISTQB® CTFL, CTAL-TA e CTAL-TM, com formação em automação web com Selenium WebDriver (Java e C#) e BDD com Cucumber. Bacharel em Sistemas de Informação e cursando pós-graduação em Engenharia de Qualidade e Teste de Software pela PUC Minas.
+Certificado ISTQB® CTFL, CTAL-TA e CTAL-TM. Bacharel em Sistemas de Informação e cursando pós-graduação em Engenharia de Qualidade e Teste de Software pela PUC Minas.
 
 ## Experiência profissional
 
@@ -62,7 +62,7 @@ Certificado ISTQB® CTFL, CTAL-TA e CTAL-TM, com formação em automação web c
 
 - **Testes:** manuais, funcionais, não funcionais, exploratórios e de regressão; testes baseados em risco; modelagem de testes (análise de valor limite); cenários e casos de teste; gestão de defeitos e evidências; homologação.
 - **Automação de testes (formação em cursos):** Selenium WebDriver com Java e C#; BDD com Cucumber.
-- **Linguagens e banco de dados:** Java, JavaScript, HTML5, CSS; SQL (Microsoft SQL Server, MySQL, Oracle).
-- **Versionamento:** Git e GitHub.
+- **Linguagens e banco de dados:** Java, JavaScript, TypeScript, Python, HTML5, CSS; SQL (Microsoft SQL Server, MySQL, Oracle).
+- **Versionamento:** Git, GitHub, GitLab e Azure Devops.
 - **Metodologias:** Scrum, Sprints, backlog, histórias de usuário, análise de requisitos e regras de negócio.
 - **Comportamentais:** comunicação com clientes e equipes, condução de treinamentos, colaboração com o time de desenvolvimento, aprendizado contínuo.
