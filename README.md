@@ -61,7 +61,7 @@ Certificado ISTQB® CTFL, CTAL-TA e CTAL-TM. Bacharel em Sistemas de Informaçã
 ## Competências
 
 - **Testes:** manuais, funcionais, não funcionais, exploratórios e de regressão; testes baseados em risco; modelagem de testes (análise de valor limite); cenários e casos de teste; gestão de defeitos e evidências; homologação.
-- **Automação de testes (formação em cursos):** Selenium WebDriver com Java e C#; BDD com Cucumber.
+- **Automação de testes (formação em cursos):** Postman, Selenium WebDriver, Cypress e Playwright; BDD com Cucumber. 
 - **Linguagens e banco de dados:** Java, JavaScript, TypeScript, Python, HTML5, CSS; SQL (Microsoft SQL Server, MySQL, Oracle).
 - **Versionamento:** Git, GitHub, GitLab e Azure Devops.
 - **Metodologias:** Scrum, Sprints, backlog, histórias de usuário, análise de requisitos e regras de negócio.
